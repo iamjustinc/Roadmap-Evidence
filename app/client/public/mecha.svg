@@ -1,0 +1,107 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+  <!--
+    Evidence-bay chassis, front elevation, exploded. Drawn on a 1600x1000
+    grid centred on x=800. The band y 450-730 between x 320-1280 is kept
+    empty so launch type can sit inside it. Strokes use currentColor; the
+    collar seam reads the mecha-seam custom property so a placement can
+    light it.
+  -->
+  <symbol id="chassis" viewBox="0 0 1600 1000">
+    <g fill="none" stroke="currentColor" stroke-linejoin="miter">
+
+      <!-- registration marks -->
+      <g stroke-width="1" opacity="0.7">
+        <path d="M40 60h40M60 40v40M1520 60h40M1540 40v40M40 940h40M60 920v40M1520 940h40M1540 920v40" />
+        <circle cx="60" cy="60" r="9" /><circle cx="1540" cy="60" r="9" />
+        <circle cx="60" cy="940" r="9" /><circle cx="1540" cy="940" r="9" />
+        <path d="M500 120h24M512 108v24M1076 120h24M1088 108v24" />
+      </g>
+
+      <!-- outer clamp brackets, echoing the RE mark -->
+      <g stroke-width="2.5">
+        <path d="M150 220H96V880h54" />
+        <path d="M1450 220h54V880h-54" />
+      </g>
+      <g stroke-width="1" opacity="0.6">
+        <path d="M110 240v620M1490 240v620" />
+        <path d="M96 400h-18M96 560h-18M96 720h-18M1504 400h18M1504 560h18M1504 720h18" />
+      </g>
+
+      <!-- articulated upper spine -->
+      <g stroke-width="1.5">
+        <rect x="770" y="52" width="60" height="34" />
+        <rect x="760" y="98" width="80" height="38" />
+        <rect x="750" y="148" width="100" height="42" />
+        <rect x="740" y="202" width="120" height="44" />
+      </g>
+      <g stroke-width="1" opacity="0.6">
+        <path d="M800 52v194M782 69h36M776 117h48M770 169h60M764 224h72" />
+      </g>
+
+      <!-- head frame around the RE mark -->
+      <path stroke-width="2" fill="currentColor" fill-opacity="0.035"
+            d="M690 282H910L948 322V420L920 445H680L652 420V322Z" />
+      <path stroke-width="1" opacity="0.55" d="M672 300H928M664 430H936M652 360h-22M948 360h22" />
+      <path class="seam" stroke="var(--mecha-seam, currentColor)" stroke-width="3" d="M736 266H864" />
+
+      <!-- shoulder plates -->
+      <g stroke-width="2" fill="currentColor" fill-opacity="0.04">
+        <path d="M640 250L600 214H330L230 300L250 400H420L560 330Z" />
+        <path d="M960 250L1000 214H1270L1370 300L1350 400H1180L1040 330Z" />
+      </g>
+      <g stroke-width="1" opacity="0.55">
+        <path d="M340 236H590M268 300H548M262 360H470" />
+        <path d="M1260 236H1010M1332 300H1052M1338 360H1130" />
+        <path d="M640 250L690 282M960 250L910 282" />
+      </g>
+
+      <!-- recessed joints -->
+      <g stroke-width="1.5">
+        <circle cx="600" cy="300" r="26" /><circle cx="600" cy="300" r="11" />
+        <circle cx="1000" cy="300" r="26" /><circle cx="1000" cy="300" r="11" />
+        <circle cx="250" cy="500" r="30" /><circle cx="250" cy="500" r="13" />
+        <circle cx="1350" cy="500" r="30" /><circle cx="1350" cy="500" r="13" />
+        <circle cx="620" cy="800" r="24" /><circle cx="620" cy="800" r="10" />
+        <circle cx="980" cy="800" r="24" /><circle cx="980" cy="800" r="10" />
+      </g>
+
+      <!-- upper arms and forearm plates (kept outside the text band) -->
+      <g stroke-width="1.5">
+        <path d="M250 400L232 470M268 470L286 400" />
+        <path d="M1350 400L1368 470M1332 470L1314 400" />
+      </g>
+      <g stroke-width="2" fill="currentColor" fill-opacity="0.04">
+        <path d="M206 532L170 600L184 760L236 800H290L316 760L300 600L276 532Z" />
+        <path d="M1394 532L1430 600L1416 760L1364 800H1310L1284 760L1300 600L1324 532Z" />
+      </g>
+      <g stroke-width="1" opacity="0.55">
+        <path d="M186 620H296M190 680H304M194 740H300" />
+        <path d="M1414 620H1304M1410 680H1296M1406 740H1300" />
+      </g>
+
+      <!-- lower spine and hip plates -->
+      <g stroke-width="1.5">
+        <rect x="748" y="746" width="104" height="36" />
+        <rect x="758" y="792" width="84" height="34" />
+        <rect x="768" y="836" width="64" height="30" />
+      </g>
+      <path stroke-width="1" opacity="0.6" d="M800 746v120" />
+      <g stroke-width="2" fill="currentColor" fill-opacity="0.04">
+        <path d="M740 764H560L470 830L500 896H700L740 852Z" />
+        <path d="M860 764H1040L1130 830L1100 896H900L860 852Z" />
+      </g>
+      <g stroke-width="1" opacity="0.55">
+        <path d="M548 790H726M504 860H720" />
+        <path d="M1052 790H874M1096 860H880" />
+      </g>
+
+      <!-- docking rail -->
+      <g stroke-width="2">
+        <path d="M200 940H1400" />
+        <path d="M200 952H1400" stroke-width="1" opacity="0.6" />
+      </g>
+      <path stroke-width="1" opacity="0.6"
+            d="M260 940v-14M380 940v-14M500 940v-14M620 940v-14M740 940v-14M860 940v-14M980 940v-14M1100 940v-14M1220 940v-14M1340 940v-14" />
+    </g>
+  </symbol>
+</svg>

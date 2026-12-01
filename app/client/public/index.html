@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <title>Roadmap Evidence</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="topbar">
+    <a class="brand" href="#dashboard" data-nav="dashboard" aria-label="Roadmap Evidence, dashboard">
+      <span class="brand-mark" aria-hidden="true"><i></i><b>RE</b><i></i></span>
+      <span class="brand-name">Roadmap Evidence</span>
+    </a>
+    <nav class="tabs" aria-label="Views">
+      <a href="#dashboard" data-nav="dashboard">Dashboard</a>
+      <a href="#shortlist" data-nav="shortlist">Shortlist</a>
+      <a href="#table" data-nav="table">Evidence table</a>
+    </nav>
+    <div class="topbar-meta">
+      <button type="button" class="source-btn" id="source-btn" aria-expanded="false" aria-controls="source-pop">
+        <span class="source-dot" aria-hidden="true"></span><span id="source-label">Reading Salesforce…</span>
+      </button>
+      <button type="button" class="ghost-btn" id="replay-btn">Replay intro</button>
+    </div>
+    <div class="source-pop" id="source-pop" hidden>
+      <p><strong>100 closed-lost opportunities across 30 fictional accounts.</strong> Every record is seeded demo data.</p>
+      <dl>
+        <dt>Reads</dt><dd>This app's server runs a fixed SOQL query through the authenticated Salesforce CLI (<code>sf data query</code>).</dd>
+        <dt>Saves</dt><dd>Approved plans are written to <code>Discovery_Plan__c</code> through Salesforce REST via the CLI, then read back by record ID.</dd>
+        <dt>Drafts</dt><dd>Suggested questions come from a deterministic template over the fetched records. No AI model is called.</dd>
+        <dt>Headless 360</dt><dd>The MCP read was demonstrated in a separate Claude Code session. This app does not call MCP.</dd>
+      </dl>
+    </div>
+  </header>
+
+  <div class="scenario-bar" id="scenario-bar" hidden role="status"></div>
+
+  <div class="page-mecha" aria-hidden="true">
+    <svg class="mecha" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" focusable="false"><use href="mecha.svg#chassis" width="1600" height="1000" /></svg>
+  </div>
+
+  <main id="main" tabindex="-1"></main>
+
+  <div class="scrim" id="scrim" hidden></div>
+  <aside class="drawer" id="drawer" role="dialog" aria-modal="true" aria-labelledby="drawer-title" hidden></aside>
+
+  <div class="launch" id="launch" hidden>
+    <svg class="mecha launch-mecha" viewBox="0 0 1600 1000" aria-hidden="true" focusable="false"><use href="mecha.svg#chassis" width="1600" height="1000" /></svg>
+    <div class="launch-stage" aria-hidden="true">
+      <div class="launch-mark">
+        <span class="bracket left"></span>
+        <span class="launch-re">RE</span>
+        <span class="bracket right"></span>
+      </div>
+      <p class="launch-title">Roadmap Evidence</p>
+      <p class="launch-sub">Which feature gap has the strongest confirmed evidence?</p>
+      <div class="launch-dock">
+        <span class="launch-module module"></span>
+        <span class="launch-clamp"></span>
+        <span class="launch-label">One module = one confirmed blocker account</span>
+      </div>
+    </div>
+    <button type="button" class="launch-skip" id="launch-skip">Skip intro</button>
+  </div>
+
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

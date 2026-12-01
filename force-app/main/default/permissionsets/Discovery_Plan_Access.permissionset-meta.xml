@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<PermissionSet xmlns="http://soap.sforce.com/2006/04/metadata">
+    <fullName>Discovery_Plan_Access</fullName>
+    <label>Discovery Plan Access</label>
+    <description>Grants the Roadmap Evidence backend's approval write path full access to Discovery_Plan__c, including field-level security on its non-required long-text fields (new custom fields are not auto-visible to Apex/API until FLS is granted).</description>
+    <objectPermissions>
+        <object>Discovery_Plan__c</object>
+        <allowCreate>true</allowCreate>
+        <allowRead>true</allowRead>
+        <allowEdit>true</allowEdit>
+        <allowDelete>true</allowDelete>
+        <viewAllRecords>true</viewAllRecords>
+        <modifyAllRecords>true</modifyAllRecords>
+    </objectPermissions>
+    <fieldPermissions>
+        <field>Discovery_Plan__c.Research_Question__c</field>
+        <readable>true</readable>
+        <editable>true</editable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <field>Discovery_Plan__c.Decision_Criterion__c</field>
+        <readable>true</readable>
+        <editable>true</editable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <field>Discovery_Plan__c.Scenario_Snapshot__c</field>
+        <readable>true</readable>
+        <editable>true</editable>
+    </fieldPermissions>
+    <fieldPermissions>
+        <field>Discovery_Plan__c.Source_Opportunity_Ids__c</field>
+        <readable>true</readable>
+        <editable>true</editable>
+    </fieldPermissions>
+</PermissionSet>

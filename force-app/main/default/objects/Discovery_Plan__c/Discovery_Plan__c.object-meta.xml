@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CustomObject xmlns="http://soap.sforce.com/2006/04/metadata">
+    <label>Discovery Plan</label>
+    <pluralLabel>Discovery Plans</pluralLabel>
+    <description>The Discovery Plan object records a PM&apos;s approved roadmap discovery decision from Roadmap Evidence. It captures Feature, Scope, Research Question, Decision Criterion, a Scenario Snapshot of baseline/scenario metrics, and Source Opportunity Ids as cited evidence. Request Id (required, external ID) prevents duplicate submissions. Status tracks Draft or Approved. Commonly used for quarterly roadmap review and discovery scoping.</description>
+    <deploymentStatus>Deployed</deploymentStatus>
+    <visibility>Public</visibility>
+    <sharingModel>ReadWrite</sharingModel>
+    <enableSearch>true</enableSearch>
+    <enableReports>true</enableReports>
+    <nameField>
+        <label>Discovery Plan Name</label>
+        <type>Text</type>
+    </nameField>
+</CustomObject>
