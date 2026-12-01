@@ -14,7 +14,7 @@ Closed-lost reasons like "Competitor selected" hide the real story, and adding u
 
 ## What you can do
 
-- **Rank feature themes** from the last 90 days of tagged closed-lost opportunities by distinct accounts, then opportunities. Value sorting is available as a separately labeled option. Each theme shows associated deal value and evidence coverage (numerator and denominator).
+- **Rank feature themes** across the seeded closed-lost opportunities by distinct accounts, then opportunities. Value sorting is available as a separately labeled option. Each theme shows associated deal value and evidence coverage (numerator and denominator).
 - **Switch between "all mentions" and "confirmed blockers"**, and watch the list and totals update together.
 - **Open any deal** in a keyboard-accessible drawer: recorded loss reason, debrief, the exact evidence excerpt, evidence level, amount and a direct Salesforce link.
 - **Run a scenario** that removes a key account to see whether a theme's ranking still holds.
